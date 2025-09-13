@@ -1,0 +1,106 @@
+/* General page styles */
+body {
+  font-family: "Verdana", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header styling */
+header {
+  background-color: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 4px solid #004a99;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+/* Section headings */
+h2 {
+  color: #0066cc;
+  margin-top: 20px;
+  border-left: 5px solid #0066cc;
+  padding-left: 10px;
+}
+
+/* Links */
+a {
+
+/* Social icon styling */
+.social-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+/* Images + figure styling */
+figure {
+  margin: 20px auto;
+  text-align: center;
+}
+img {
+  border: 3px solid #ccc;
+  border-radius: 12px;
+  padding: 5px;
+  max-width: 100%;
+  height: auto;
+}
+figcaption {
+  font-style: italic;
+  margin-top: 5px;
+  color: #555;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 20px auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+caption {
+  caption-side: top;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background-color: #0066cc;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* List styling (remove bullets, add custom style) */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+ul li {
+  background: #e6f2ff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background-color: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  border-top: 4px solid #004a99;
+}
